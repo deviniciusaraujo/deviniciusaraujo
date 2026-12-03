@@ -1,13 +1,13 @@
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,100:1F6FEB&height=160&section=header&text=Vinicius%20Araujo&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
 
-# Olá, eu sou o Vinicius Araujo 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1F6FEB&center=true&vCenter=true&width=600&lines=Ol%C3%A1%21+Eu+sou+o+Vinicius+%F0%9F%91%8B;Estagi%C3%A1rio+em+Desenvolvimento+Full+Stack+%F0%9F%92%BB;Gest%C3%A3o+da+TI+%E2%80%A2+Fatec+Barueri+%F0%9F%8E%93;Rumo+%C3%A0+Gest%C3%A3o+de+Projetos+e+Agilidade+%F0%9F%9A%80" />
+</p>
 
-**Estudante de Gestão da TI · Análise de Negócios · Gestão de Projetos**
-
-<a href="https://www.linkedin.com/in/vinicius-ajesus/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:vinicius.araujoprofi@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/vinicius-ajesus/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:vinicius.araujoprofi@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 ---
 
@@ -87,3 +87,5 @@ Proposta de rastreamento de balanças e termômetros com RFID, para melhorar o c
 </picture>
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:0D1B2A&height=120&section=footer" />
